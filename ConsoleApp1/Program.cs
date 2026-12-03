@@ -4,7 +4,7 @@ class Program
 {
     static void Main()
     {
-        int[] numbers = { 15, 12, 14, 9, 15, 16 };
+        int[] numbers = { 15, 13, 14, 9, 15, 16 };
 
         Console.WriteLine("Початковий масив:");
         PrintArray(numbers);
